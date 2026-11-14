@@ -1,0 +1,10 @@
+{
+  "entrypoint": "bot.py",
+  "runtime_files": [
+    "bot.py",
+    "accepted_a.py",
+    "parameters.json",
+    "bot_package.json"
+  ],
+  "parameters_file": "parameters.json"
+}
